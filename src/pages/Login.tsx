@@ -9,6 +9,7 @@ import { Users } from "lucide-react";
 
 const Login = () => {
   const [showCredentials, setShowCredentials] = useState(false);
+  const [activeTab, setActiveTab] = useState("signin");
   
   // Pre-registered student accounts
   const registeredStudents = [
@@ -34,6 +35,11 @@ const Login = () => {
     { id: "CSI020", email: "student20@csi.edu", password: "CSI2023!" },
   ];
   
+  // Function to switch to the signin tab
+  const switchToSignInTab = () => {
+    setActiveTab("signin");
+  };
+  
   return (
     <div className="min-h-screen flex flex-col bg-gradient-to-b from-purple-900 to-purple-700">
       <Navbar />
@@ -47,7 +53,7 @@ const Login = () => {
           
           <Card className="bg-white/10 backdrop-blur-md border border-purple-300/20">
             <CardContent className="p-6">
-              <Tabs defaultValue="signin" className="w-full">
+              <Tabs value={activeTab} onValueChange={setActiveTab} className="w-full">
                 <TabsList className="grid w-full grid-cols-2 mb-6 bg-purple-700/30">
                   <TabsTrigger value="signin" className="data-[state=active]:bg-purple-500">Sign In</TabsTrigger>
                   <TabsTrigger value="students" className="data-[state=active]:bg-purple-500">Registered Students</TabsTrigger>
@@ -111,7 +117,7 @@ const Login = () => {
                       </p>
                       <Button 
                         variant="default" 
-                        onClick={() => document.querySelector('[data-state="inactive"][value="signin"]')?.click()}
+                        onClick={switchToSignInTab}
                         className="w-full bg-purple-500 hover:bg-purple-600"
                       >
                         Back to Sign In
@@ -143,3 +149,4 @@ const Login = () => {
 };
 
 export default Login;
+
