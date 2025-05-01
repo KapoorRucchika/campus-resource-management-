@@ -5,11 +5,11 @@ import { Link } from "react-router-dom";
 
 const Hero = () => {
   return (
-    <div className="relative bg-college-navy text-white overflow-hidden">
+    <div className="relative bg-purple-700 text-white overflow-hidden">
       <div className="absolute inset-0 z-0 opacity-20">
         <img
-          src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158"
-          alt="College background"
+          src="https://images.unsplash.com/photo-1517430816045-df4b7de11d1d"
+          alt="Technology background"
           className="w-full h-full object-cover"
         />
       </div>
@@ -17,16 +17,15 @@ const Hero = () => {
         <div className="text-center">
           <h1 className="text-4xl font-extrabold tracking-tight sm:text-5xl lg:text-6xl">
             <span className="block">Welcome to</span>
-            <span className="block text-college-gold">College Chronicle Connect</span>
+            <span className="block text-purple-200">CSI Learning & Innovation</span>
           </h1>
           <p className="mt-6 max-w-lg mx-auto text-xl sm:max-w-2xl">
-            Discover campus events, celebrations, and academic milestones - past and present.
-            Stay connected with your college community.
+            Discover tech workshops, hackathons, and learning events. Join our community of innovators and tech enthusiasts.
           </p>
           <div className="mt-10 max-w-sm mx-auto sm:max-w-none sm:flex sm:justify-center">
             <div className="space-y-4 sm:space-y-0 sm:space-x-4">
               <Link to="/events">
-                <Button className="bg-college-gold text-college-navy hover:bg-college-gold/90 px-8 py-3 text-base font-medium">
+                <Button className="bg-white text-purple-700 hover:bg-purple-100 px-8 py-3 text-base font-medium">
                   Browse Events
                 </Button>
               </Link>

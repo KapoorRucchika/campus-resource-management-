@@ -31,10 +31,10 @@ const Events = () => {
     <div className="min-h-screen flex flex-col">
       <Navbar />
       
-      <div className="bg-college-navy text-white py-10">
+      <div className="bg-purple-700 text-white py-10">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-          <h1 className="text-3xl font-bold">College Events</h1>
-          <p className="mt-2">Discover all past and upcoming campus activities</p>
+          <h1 className="text-3xl font-bold">CSI Club Events</h1>
+          <p className="mt-2">Discover all past and upcoming CSI activities</p>
         </div>
       </div>
       
@@ -56,7 +56,7 @@ const Events = () => {
                 variant={categoryFilter === category ? "default" : "outline"}
                 size="sm"
                 onClick={() => setCategoryFilter(category)}
-                className={categoryFilter === category ? "bg-college-gold text-college-navy" : ""}
+                className={categoryFilter === category ? "bg-purple-600 hover:bg-purple-700" : ""}
               >
                 {category.charAt(0).toUpperCase() + category.slice(1)}
               </Button>
@@ -77,11 +77,11 @@ const Events = () => {
         )}
       </div>
       
-      <footer className="mt-auto bg-college-navy text-white py-8">
+      <footer className="mt-auto bg-purple-700 text-white py-8">
         <div className="container mx-auto px-4 text-center">
-          <h3 className="text-xl font-bold text-college-gold mb-4">College Chronicle Connect</h3>
-          <p className="mb-4">Stay connected with campus events and activities</p>
-          <p className="text-sm">&copy; {new Date().getFullYear()} College Chronicle. All rights reserved.</p>
+          <h3 className="text-xl font-bold text-white mb-4">CSI Learning & Innovation Hub</h3>
+          <p className="mb-4">Join our community of tech innovators and learners</p>
+          <p className="text-sm">&copy; {new Date().getFullYear()} CSI Learning & Innovation. All rights reserved.</p>
         </div>
       </footer>
     </div>

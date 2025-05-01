@@ -21,8 +21,8 @@ const Index = () => {
       <section className="py-12 bg-gray-50">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="mb-8 text-center">
-            <h2 className="text-3xl font-bold text-college-navy">Featured Events</h2>
-            <p className="text-gray-600 mt-2">Discover what's happening on campus</p>
+            <h2 className="text-3xl font-bold text-purple-700">Featured Events</h2>
+            <p className="text-gray-600 mt-2">Discover upcoming workshops and hackathons</p>
           </div>
           
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -33,7 +33,7 @@ const Index = () => {
           
           <div className="mt-12 text-center">
             <Link to="/events">
-              <Button className="bg-college-navy hover:bg-college-navy/90">
+              <Button className="bg-purple-600 hover:bg-purple-700">
                 View All Events
               </Button>
             </Link>
@@ -41,11 +41,11 @@ const Index = () => {
         </div>
       </section>
       
-      <footer className="bg-college-navy text-white py-8">
+      <footer className="bg-purple-700 text-white py-8">
         <div className="container mx-auto px-4 text-center">
-          <h3 className="text-xl font-bold text-college-gold mb-4">College Chronicle Connect</h3>
-          <p className="mb-4">Stay connected with campus events and activities</p>
-          <p className="text-sm">&copy; {new Date().getFullYear()} College Chronicle. All rights reserved.</p>
+          <h3 className="text-xl font-bold text-white mb-4">CSI Learning & Innovation Hub</h3>
+          <p className="mb-4">Join our community of tech innovators and learners</p>
+          <p className="text-sm">&copy; {new Date().getFullYear()} CSI Learning & Innovation. All rights reserved.</p>
         </div>
       </footer>
     </div>
